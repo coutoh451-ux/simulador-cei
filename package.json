@@ -1,0 +1,25 @@
+{
+  "name": "cei_novo",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "dependencies": {
+    "@expo/vector-icons": "^15.1.1",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.14",
+    "expo": "~56.0.6",
+    "metro": "^0.84.4",
+    "metro-resolver": "^0.84.4",
+    "react-native": "^0.85.3",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
